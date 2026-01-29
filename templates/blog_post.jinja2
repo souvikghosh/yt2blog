@@ -1,0 +1,45 @@
+# {{ title }}
+
+**TL;DR:** {{ summary }}
+
+---
+
+## Introduction
+
+{{ introduction }}
+
+{% for section in sections %}
+## {{ section.title }}
+
+{% if section.is_list and section.list_items %}
+{% for item in section.list_items %}
+- {{ item }}
+{% endfor %}
+
+{% endif %}
+{{ section.content }}
+
+{% endfor %}
+## Key Takeaways
+
+{% for takeaway in takeaways %}
+- {{ takeaway }}
+{% endfor %}
+
+{% if quotes %}
+## Quotable Moments
+
+{% for quote in quotes %}
+> "{{ quote }}"
+
+{% endfor %}
+{% endif %}
+## Resources
+
+- [Watch the original video]({{ video_url }})
+- Channel: {{ channel }}
+- Duration: {{ duration_formatted }}
+
+---
+
+*This post was generated from [{{ video_title }}]({{ video_url }})*

@@ -1,0 +1,52 @@
+# Show Notes: {{ video_title }}
+
+**Channel:** {{ channel }}
+**Duration:** {{ duration_formatted }}
+**Link:** {{ video_url }}
+
+---
+
+## Episode Summary
+
+{{ summary }}
+
+---
+
+## Topics Covered
+
+{% for section in sections %}
+### {{ section.title }}
+
+{{ section.content | truncate(300) }}
+
+{% endfor %}
+
+---
+
+## Key Points
+
+{% for takeaway in takeaways %}
+- {{ takeaway }}
+{% endfor %}
+
+{% if quotes %}
+---
+
+## Notable Quotes
+
+{% for quote in quotes %}
+> "{{ quote }}"
+
+{% endfor %}
+{% endif %}
+
+---
+
+## Resources & Links
+
+- [Watch on YouTube]({{ video_url }})
+- Channel: {{ channel }}
+
+---
+
+*Generated with yt2blog*

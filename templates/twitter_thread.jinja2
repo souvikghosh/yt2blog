@@ -1,0 +1,26 @@
+{% macro tweet(text, num) %}
+{{ num }}/{{ total_tweets }}
+
+{{ text }}
+{% endmacro %}
+🧵 THREAD: {{ title }}
+
+{{ summary }}
+
+{% for tweet_content in tweets %}
+---
+
+{{ loop.index }}/{{ tweets|length }}
+
+{{ tweet_content }}
+
+{% endfor %}
+---
+
+{{ tweets|length + 1 }}/{{ tweets|length + 1 }}
+
+📺 Watch the full video: {{ video_url }}
+
+Follow for more content breakdowns!
+
+#YouTube #ContentSummary

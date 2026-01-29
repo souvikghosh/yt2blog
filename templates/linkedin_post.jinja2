@@ -1,0 +1,27 @@
+{{ title }}
+
+{{ summary }}
+
+{% if sections %}
+Here's what I learned:
+
+{% for section in sections[:3] %}
+{{ loop.index }}. {{ section.title }}
+{% endfor %}
+
+{% endif %}
+{% if takeaways %}
+Key takeaways:
+
+{% for takeaway in takeaways[:3] %}
+✅ {{ takeaway }}
+
+{% endfor %}
+{% endif %}
+{% if quotes %}
+💡 "{{ quotes[0] }}"
+
+{% endif %}
+Watch the full breakdown: {{ video_url }}
+
+#ProfessionalDevelopment #Learning #{{ channel | replace(" ", "") }}

@@ -1,0 +1,40 @@
+# {{ title }}
+
+*From: {{ channel }} | Duration: {{ duration_formatted }}*
+
+---
+
+## The Gist
+
+{{ summary }}
+
+---
+
+## What You'll Learn
+
+{{ introduction }}
+
+{% for section in sections %}
+### {{ section.title }}
+
+{{ section.content | truncate(500) }}
+
+{% endfor %}
+
+---
+
+## Quick Takeaways
+
+{% for takeaway in takeaways %}
+{{ loop.index }}. {{ takeaway }}
+{% endfor %}
+
+---
+
+## Watch the Video
+
+Ready for the full experience? [Watch "{{ video_title }}" here]({{ video_url }}).
+
+---
+
+*This summary was generated automatically. [Learn more about yt2blog](https://github.com/example/yt2blog)*
